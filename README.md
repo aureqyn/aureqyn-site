@@ -2,49 +2,49 @@
 
 # ✨ aureqyn-site
 
-### Rumah digital Aureqyn di [aureqyn.app](https://aureqyn.app) 🌿
+### Aureqyn's digital home at [aureqyn.app](https://aureqyn.app) 🌿
 
-*Dibangun terbuka, dirancang dengan niat — satu commit dalam satu waktu.*
+*A warm, open, and intentional little corner of the internet — built in public, one commit at a time.*
 
-[🌐 **aureqyn.app**](https://aureqyn.app) &nbsp;·&nbsp; [👋 **Profil @aureqyn**](https://github.com/aureqyn) &nbsp;·&nbsp; [▲ **Di-deploy dengan Vercel**](https://vercel.com)
+[🌐 **aureqyn.app**](https://aureqyn.app) &nbsp;·&nbsp; [👋 **@aureqyn on GitHub**](https://github.com/aureqyn) &nbsp;·&nbsp; [▲ **Deployed on Vercel**](https://vercel.com)
 
 </div>
 
 ---
 
-## 👋 Tentang repo ini
+## 👋 About this repository
 
-Ini adalah kode sumber situs **Aureqyn** — ruang kecil di internet yang hangat, terbuka, dan penuh niat. Situsnya sengaja dibuat **sederhana dan ringan**: satu halaman HTML statis, tanpa build step, tanpa dependensi.
+This is the source code for **Aureqyn** — a small space on the internet designed to feel warm, open, and intentional. The site is deliberately **simple and light**: one static HTML page, with no build step and no dependencies.
 
-| 📄 Berkas | Isi |
+> 🌱 *Everything here grows slowly, carefully, and in public.*
+
+| 📄 File | What it holds |
 | --- | --- |
-| [`index.html`](index.html) | Halaman utama aureqyn.app — seluruh situs, dalam satu berkas |
-| [`README.md`](README.md) | Dokumen yang sedang kamu baca ini |
+| [`index.html`](index.html) | The aureqyn.app homepage — the whole site, in a single file |
+| [`README.md`](README.md) | The document you're reading right now |
 
-## 🧭 Prinsip
+## 🧭 Principles
 
-- 🌿 **Hangat** — teknologi yang terasa manusiawi.
-- 🔓 **Terbuka** — dibangun di ruang publik, prosesnya bisa diikuti.
-- 🎨 **Penuh niat** — detail kecil diperhatikan.
-- 🪶 **Ringan** — statis, cepat, tanpa beban berlebih.
+- 🌿 **Warm** — technology that feels human.
+- 🔓 **Open** — built in public, so the process is easy to follow.
+- 🎨 **Intentional** — small details, chosen with care.
+- 🪶 **Light** — static, fast, and free of unnecessary weight.
 
-## 🚀 Deploy
+## 🚀 Deployment
 
-Situs ini di-deploy lewat **Vercel** (project `aureqyn`) dan tinggal di:
+The site is deployed through **Vercel** (the `aureqyn` project) and lives at:
 
 - 🌐 **https://aureqyn.app**
 - 🌐 **https://www.aureqyn.app**
 
-Tidak ada perintah build — Vercel menyajikan `index.html` apa adanya.
+There is no build command — Vercel serves `index.html` exactly as it is.
 
 ## 🌱 Status
 
-Baru ditanam pada **19 Desember 2026** dan sedang ditumbuhkan pelan-pelan. Nantikan daun-daun berikutnya. 🌿
+Freshly planted on **December 19, 2026**, and growing slowly. More leaves are on the way. 🍃
 
 ---
 
 <div align="center">
-
-<sub>✨ Aureqyn · Indonesia 🇮🇩 · 2026 — dibuat dengan niat, dirawat dengan sabar 🌱</sub>
-
+<sub>✨ Aureqyn · 2026 — made with intention, tended with patience 🌱</sub>
 </div>
